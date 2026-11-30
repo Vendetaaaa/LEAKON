@@ -10,8 +10,8 @@
     <img src="misc/LEAKON.png" height="250" alt="LEAKON" />
 </p>
 
-### Contribuitori:
-RoSEF 2026: [Henea Rareș](https://github.com/Vendetaaaa) & [Stadler Rareș](https://github.com/RaresInsine) - premiul I, medalie de aur, 100/100
+### Rezultate:
+RoSEF 2026, etapa națională: [Henea Rareș](https://github.com/Vendetaaaa) & [Stadler Rareș](https://github.com/RaresInsine) - premiul I, medalie de aur, 100/100
 
 ONCS 2027: [Henea Rareș](https://github.com/Vendetaaaa) & [Stadler Rareș](https://github.com/RaresInsine) - curând
 
