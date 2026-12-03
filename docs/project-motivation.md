@@ -20,9 +20,6 @@ de la zero. Dacă ne-am întoarce în timp pentru a retrăi toate blocajele
 mentale și orele de somn pierdute, nu aș schimba nimic.
 
 <p align="center">
-    <img src="../misc/Echipa.png" width="50%" alt="TEAM2" />
-</p>
-
-<p align="center">
-    <img src="../misc/Team3.jpg" width=180px alt="TEAMM" />
+    <img src="../misc/Echipa.png" width="45%" alt="TEAM2" />
+    <img src="../misc/Team3.jpg" width="19.1820%" alt="TEAMM" />
 </p>
