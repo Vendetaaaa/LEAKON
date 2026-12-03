@@ -32,7 +32,7 @@ ONCS 2027: [Henea Rareș](https://github.com/Vendetaaaa) & [Stadler Rareș](http
 ## Structura proiectului:
 
 ```text
-RoSEF26-27/
+LEAKON/
 ├── .github/
 │   └── workflows/
 ├── docs/
