@@ -1,7 +1,7 @@
 Arhitectura proiectului ( exceptând .git ):
 
 ```text
-RoSEF26-27/
+LEAKON/
 |-- .github/
 |   |-- workflows/
 |   |   |-- benchmark.yml
