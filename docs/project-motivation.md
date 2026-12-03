@@ -22,3 +22,7 @@ mentale și orele de somn pierdute, nu aș schimba nimic.
 <p align="center">
     <img src="../misc/Echipa.png" width="50%" alt="TEAM2" />
 </p>
+
+<p align="center">
+    <img src="../misc/Team3.jpg" width=180px alt="TEAMM" />
+</p>
