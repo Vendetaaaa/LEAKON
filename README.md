@@ -7,7 +7,7 @@
 # Proiect de Cercetare și Inovație
 
 <p align="center">
-    <img src="misc/LEAKON.png" height="250" alt="LEAKON" />
+    <img src="misc/LEAKON-bbg.jpg" height="250" alt="LEAKON" />
 </p>
 
 ### Rezultate:
